@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You Everyone ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg,#050505,#17131c,#080808);
+    color: white;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    padding: 25px 15px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    text-align: center;
+    padding-top: 70px;
+}
+
+h1 {
+    font-size: clamp(35px,8vw,65px);
+    letter-spacing: 3px;
+    line-height: 1.3;
+    animation: fade 1.5s ease;
+}
+
+.subtitle {
+    color: #d6a6d0;
+    font-size: 22px;
+    margin-top: 15px;
+    letter-spacing: 3px;
+}
+
+.small {
+    color: #999;
+    margin: 25px 0;
+    line-height: 1.8;
+}
+
+button {
+    background: transparent;
+    color: white;
+    border: 1px solid #b58aaf;
+    padding: 14px 28px;
+    cursor: pointer;
+    font-size: 15px;
+    letter-spacing: 2px;
+    transition: .3s;
+    border-radius: 8px;
+}
+
+button:hover {
+    background: #b58aaf;
+    color: black;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+    animation: fade 0.8s ease;
+}
+
+.names {
+    display: grid;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.name-card {
+    background: rgba(255,255,255,.04);
+    border: 1px solid #554157;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: .3s;
+    font-size: 21px;
+}
+
+.name-card:hover {
+    background: #342439;
+    border-color: #d6a6d0;
+    transform: translateY(-3px);
+}
+
+.name-card span {
+    display: block;
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 8px;
+}
+
+.message {
+    background: rgba(255,255,255,.04);
+    border: 1px solid #554157;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 25px;
+    text-align: left;
+    line-height: 2;
+    color: #ddd;
+    white-space: pre-line;
+}
+
+.message h2 {
+    text-align: center;
+    color: #e5b6db;
+    margin-bottom: 20px;
+    font-size: 29px;
+}
+
+.poetry {
+    text-align: center;
+    color: #e7badf;
+    font-size: 19px;
+    line-height: 2;
+    margin: 22px 0;
+}
+
+.footer {
+    color: #777;
+    margin-top: 45px;
+    font-size: 13px;
+}
+
+.back {
+    margin-top: 25px;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- HOME PAGE -->
+<section id="home" class="page active">
+
+    <h1>THANK YOU EVERYONE</h1>
+
+    <div class="subtitle">FOR THIS YEAR ❤️</div>
+
+    <p class="small">
+        Some people make a year unforgettable.<br>
+        This little space is for all of you.
+    </p>
+
+    <button onclick="showPage('names')">
+        OPEN THE WEBSITE
+    </button>
+
+</section>
+
+
+<!-- NAMES PAGE -->
+<section id="names" class="page">
+
+    <h1 style="font-size:36px;">CLICK YOUR NAME</h1>
+
+    <p class="small">
+        Every person has a special place in my heart.
+    </p>
+
+    <div class="names">
+
+        <div class="name-card" onclick="openMessage('reyan')">
+            Reyan
+            <span>Click to read your message ❤️</span>
+        </div>
+
+        <div class="name-card" onclick="openMessage('habiba')">
+            Habiba Api
+            <span>Click to read your message ❤️</span>
+        </div>
+
+        <div class="name-card" onclick="openMessage('shameer')">
+            Shameer Bhai
+            <span>Click to read your message ❤️</span>
+        </div>
+
+        <div class="name-card" onclick="openMessage('harry')">
+            Harry Bhai
+            <span>Click to read your message ❤️</span>
+        </div>
+
+        <div class="name-card" onclick="openMessage('haya')">
+            Haya Api
+            <span>Click to read your message ❤️</span>
+        </div>
+
+        <div class="name-card" onclick="openMessage('hiba')">
+            Hiba Api
+            <span>Click to read your message ❤️</span>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with love ❤️
+    </div>
+
+</section>
+
+
+<!-- MESSAGE PAGE -->
+<section id="message" class="page">
+
+    <div id="messageContent" class="message"></div>
+
+    <div style="text-align:center">
+        <button class="back" onclick="showPage('names')">
+            ← BACK TO NAMES
+        </button>
+    </div>
+
+</section>
+
+</div>
+
+
+<script>
+
+const messages = {
+
+reyan: `
+<h2>Dear Reyan ❤️</h2>
+
+You were my best friend, my brother, and one of the most important people in my life.
+
+You were always there for me when there was no one else. I will always cherish those beautiful moments we shared together.
+
+I just loved every moment spent with you. No matter where life takes us, I will always stay connected to you.
+
+You will always have a special place in my heart.
+
+<div class="poetry">
+دوستی نام ہے سکھ دکھ کی کہانی کا<br>
+دوستی نام ہے ہر لمحہ ساتھ نبھانے کا<br>
+فاصلے چاہے کتنے بھی ہو جائیں<br>
+رشتہ نہیں ٹوٹتا سچے دوستوں کا
+</div>
+
+<b>Best of luck for your future, bro! ❤️</b>
+
+Whatever happens in life, whenever you need me, just remember me and reach out. I'll always be there.
+
+Allah Hafiz 👀🫶🏻
+`,
+
+habiba: `
+<h2>Dear Habiba Api ❤️</h2>
+
+What should I even write for you?
+
+While I'm telling everyone that I'm always available for them, you're the person who has always been available for me.
+
+Thank you soooo much for everything. I genuinely appreciate every little thing you've done for me.
+
+I will never forget you or the beautiful moments we've shared.
+
+You're truly one of the best people I've ever met.
+
+<div class="poetry">
+کچھ لوگ زندگی میں دعا بن کر آتے ہیں<br>
+بے لوث محبت کا احساس دلاتے ہیں<br>
+نہ کوئی غرض، نہ کوئی مطلب ہوتا ہے<br>
+بس اپنے خلوص سے دل میں جگہ بناتے ہیں ❤️
+</div>
+
+Always take care of yourself, Api. You're genuinely an amazing person.
+
+Aur haan, ab bari ho gayi hain, please ulte seedhe kaam mat karna! 😂
+
+Kabhi bhi koi masla ho, don't hesitate to remember me. I'll always be here.
+
+Thank you for everything. I'll never forget you.
+
+Take care. Allah Hafiz 👀🫶🏻
+`,
+
+shameer: `
+<h2>Dear Shameer Bhai ❤️</h2>
+
+I know I spent very little time with you, but honestly, even that little time was so special.
+
+Tang karne ka jo maza aapke saath aata tha, woh kisi aur ke saath nahi! 😂❤️
+
+You were like a brother and a jaan. I genuinely loved every moment I spent with you.
+
+Always take care of yourself, Bhai.
+
+May Allah always keep you happy and create endless love for you in Bhabhi's heart.
+
+<div class="poetry">
+نہ دولت چاہیے، نہ شہرت کا مقام چاہیے<br>
+مجھے تو زندگی میں بس اچھے یار چاہئیں<br>
+جو مشکل وقت میں بھی ساتھ نہ چھوڑیں<br>
+ایسے دوست ہر کسی کو بار بار چاہئیں ❤️
+</div>
+
+Take care of yourself, brooo! Best of luck for your future.
+
+I truly loved my time with you.
+
+Allah Hafiz 👀🫶🏻
+`,
+
+harry: `
+<h2>Dear Harry Bhai ❤️</h2>
+
+We didn't get to talk much, but whatever little interaction we had, I genuinely found you to be a great person.
+
+You're honestly a good-hearted person, and Haya Api deserves someone like you.
+
+Always take good care of yourself, and please take extra care of Haya Api too.
+
+May Allah always keep you both happy and bless your relationship with endless love and understanding.
+
+<div class="poetry">
+دوستی وقت گزارنے کا نام نہیں<br>
+یہ تو دل سے دل کا تعلق ہوتا ہے<br>
+کچھ لوگ کم وقت میں بھی<br>
+زندگی بھر کی یاد بن جاتے ہیں ❤️
+</div>
+
+Take care, bro! Best of luck for everything ahead.
+
+May Allah make every step of your future beautiful.
+
+Allah Hafiz 🫶🏻🫶🏻🌷
+`,
+
+haya: `
+<h2>Dear Haya Api ❤️</h2>
+
+You are the best sister I could ever ask for.
+
+I never thought that the emptiness of not having a sister in my life could ever be filled, but you made it possible.
+
+Thank you sooo much for being such a wonderful sister.
+
+You have given me a feeling I never thought I would experience. I will always be grateful to you.
+
+<div class="poetry">
+بہن وہ نہیں جو صرف خون کا رشتہ ہو<br>
+بہن وہ ہے جو ہر حال میں اپنا لگے<br>
+کچھ رشتے اللہ خود بناتا ہے<br>
+جو زندگی بھر دل کے قریب رہتے ہیں ❤️
+</div>
+
+May Allah bless your destiny, fill your life with happiness, and give you everything your heart wishes for.
+
+Whatever problem you face, you can always remember me on Snapchat.
+
+Don't hesitate to message me.
+
+Take care, Api. Allah Hafiz 👀🫶🏻
+`,
+
+hiba: `
+<h2>Dear Hiba Api ❤️</h2>
+
+Everyone deserves a sister-in-law like you. You're honestly the best!
+
+I absolutely loved the time I spent with you. Tang karne mein jo maza aata tha, woh toh alag hi level ka tha. 😂❤️
+
+But seriously, I'm sorry if I ever hurt you, even unintentionally. I never wanted to make you feel bad.
+
+<div class="poetry">
+کچھ رشتے لفظوں کے محتاج نہیں ہوتے<br>
+کچھ لوگ دل کے بہت قریب ہوتے ہیں<br>
+خوش نصیب ہوتے ہیں وہ لوگ جنہیں<br>
+آپ جیسے پیارے رشتے نصیب ہوتے ہیں ❤️
+</div>
+
+Always stay strong, Api.
+
+No matter what happens, you can come to me without any hesitation or fear of being judged.
+
+You never have to feel shy around me.
+
+I'll always be available whenever you need me.
+
+Take care of yourself. Allah Hafiz 👀🫶🏻
+`
+
+};
+
+
+function showPage(pageId) {
+
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById(pageId).classList.add('active');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+
+function openMessage(name) {
+
+    document.getElementById('messageContent').innerHTML =
+        messages[name];
+
+    showPage('message');
+
+}
+
+</script>
+
+</body>
+</html>
